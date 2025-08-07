@@ -1,0 +1,158 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>OOPs MCQ Quiz</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 40px;
+    }
+    h2 {
+      color: #333;
+    }
+    .question {
+      margin-bottom: 20px;
+    }
+    .result {
+      font-weight: bold;
+      margin-top: 20px;
+      color: green;
+    }
+    button {
+      padding: 10px 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>OOPs MCQ Quiz (10 Questions)</h2>
+
+  <form id="quizForm">
+
+    <!-- Question 1 -->
+    <div class="question">
+      <p>1. What does OOP stand for?</p>
+      <input type="radio" name="q1" value="a"> Only Oriented Programming<br>
+      <input type="radio" name="q1" value="b"> Optional Object Programming<br>
+      <input type="radio" name="q1" value="c"> Ordinary Object Programming<br>
+      <input type="radio" name="q1" value="d"> <strong>Object-Oriented Programming</strong><br>
+    </div>
+
+    <!-- Question 2 -->
+    <div class="question">
+      <p>2. Which of the following is not a feature of OOP?</p>
+      <input type="radio" name="q2" value="a"> Encapsulation<br>
+      <input type="radio" name="q2" value="b"> Inheritance<br>
+      <input type="radio" name="q2" value="c"> Compilation<br>
+      <input type="radio" name="q2" value="d"> Polymorphism<br>
+    </div>
+
+    <!-- Question 3 -->
+    <div class="question">
+      <p>3. Which concept of OOP is aimed at bundling data and functions together?</p>
+      <input type="radio" name="q3" value="a"> Inheritance<br>
+      <input type="radio" name="q3" value="b"> <strong>Encapsulation</strong><br>
+      <input type="radio" name="q3" value="c"> Abstraction<br>
+      <input type="radio" name="q3" value="d"> Polymorphism<br>
+    </div>
+
+    <!-- Question 4 -->
+    <div class="question">
+      <p>4. What allows a class to be derived from another class?</p>
+      <input type="radio" name="q4" value="a"> Compilation<br>
+      <input type="radio" name="q4" value="b"> Polymorphism<br>
+      <input type="radio" name="q4" value="c"> <strong>Inheritance</strong><br>
+      <input type="radio" name="q4" value="d"> Abstraction<br>
+    </div>
+
+    <!-- Question 5 -->
+    <div class="question">
+      <p>5. What is it called when one function behaves differently based on parameters?</p>
+      <input type="radio" name="q5" value="a"> Abstraction<br>
+      <input type="radio" name="q5" value="b"> <strong>Polymorphism</strong><br>
+      <input type="radio" name="q5" value="c"> Overriding<br>
+      <input type="radio" name="q5" value="d"> Inheritance<br>
+    </div>
+
+    <!-- Question 6 -->
+    <div class="question">
+      <p>6. Which feature hides internal details from the user?</p>
+      <input type="radio" name="q6" value="a"> Inheritance<br>
+      <input type="radio" name="q6" value="b"> Polymorphism<br>
+      <input type="radio" name="q6" value="c"> Encapsulation<br>
+      <input type="radio" name="q6" value="d"> <strong>Abstraction</strong><br>
+    </div>
+
+    <!-- Question 7 -->
+    <div class="question">
+      <p>7. Which of these is a class?</p>
+      <input type="radio" name="q7" value="a"> A template<br>
+      <input type="radio" name="q7" value="b"> <strong>A blueprint</strong><br>
+      <input type="radio" name="q7" value="c"> A process<br>
+      <input type="radio" name="q7" value="d"> A memory<br>
+    </div>
+
+    <!-- Question 8 -->
+    <div class="question">
+      <p>8. What is an object in OOP?</p>
+      <input type="radio" name="q8" value="a"> A variable<br>
+      <input type="radio" name="q8" value="b"> A function<br>
+      <input type="radio" name="q8" value="c"> <strong>An instance of a class</strong><br>
+      <input type="radio" name="q8" value="d"> A code block<br>
+    </div>
+
+    <!-- Question 9 -->
+    <div class="question">
+      <p>9. Which access modifier makes a member visible only to its own class?</p>
+      <input type="radio" name="q9" value="a"> public<br>
+      <input type="radio" name="q9" value="b"> <strong>private</strong><br>
+      <input type="radio" name="q9" value="c"> protected<br>
+      <input type="radio" name="q9" value="d"> static<br>
+    </div>
+
+    <!-- Question 10 -->
+    <div class="question">
+      <p>10. Which principle of OOP is supported by function overloading?</p>
+      <input type="radio" name="q10" value="a"> Inheritance<br>
+      <input type="radio" name="q10" value="b"> <strong>Polymorphism</strong><br>
+      <input type="radio" name="q10" value="c"> Encapsulation<br>
+      <input type="radio" name="q10" value="d"> Abstraction<br>
+    </div>
+
+    <button type="button" onclick="checkAnswers()">Submit</button>
+    <div class="result" id="result"></div>
+
+  </form>
+
+  <script>
+    function checkAnswers() {
+      const correctAnswers = {
+        q1: 'd',
+        q2: 'c',
+        q3: 'b',
+        q4: 'c',
+        q5: 'b',
+        q6: 'd',
+        q7: 'b',
+        q8: 'c',
+        q9: 'b',
+        q10: 'b'
+      };
+
+      let score = 0;
+      for (let key in correctAnswers) {
+        const answer = document.querySelector(`input[name="${key}"]:checked`);
+        if (answer && answer.value === correctAnswers[key]) {
+          score++;
+        }
+      }
+
+      document.getElementById('result').textContent = `Your score: ${score}/10`;
+    }
+  </script>
+
+</body>
+</html>
